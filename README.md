@@ -22,4 +22,4 @@ at launch. Play it at [rodacato.github.io/grimfold](https://rodacato.github.io/g
 | [LORE.md](LORE.md) | **Spoilers.** The truth under the bay, for whoever writes the next diary or volume |
 | [ASSETS.md](ASSETS.md) | The art to request, and [docs/art-pipeline.md](docs/art-pipeline.md) for how |
 
-Free and open: no accounts, no ads, no payments. Code, original text and original art under the MIT license; the public-domain sources stay public domain.
+Free and open: no accounts, no ads, no payments. Code, original text and original art under the [MIT license](LICENSE); the public-domain sources stay public domain.
